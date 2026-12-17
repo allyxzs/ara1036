@@ -1,0 +1,7 @@
+{
+  "monthly_kwh": 450,
+  "roof_m2": 40,
+  "orientation": "north",
+  "irradiation": 5.0,
+  "tariff": 0.95
+}
